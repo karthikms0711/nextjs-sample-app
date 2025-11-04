@@ -124,7 +124,10 @@ export default function HomePage() {
                   onChange={(e) => setMaxPrice(Number(e.target.value))}
                   aria-label="Maximum price"
                 />
-                <div className="price-badge">₹{maxPrice.toLocaleString()}</div>
+                <div className="price-badge">
+  ₹{maxPrice.toLocaleString("en-IN")}
+</div>
+
               </div>
             </div>
 
@@ -176,7 +179,8 @@ export default function HomePage() {
               <div className="card-body">
                 <div className="card-top">
                   <div className="card-title">{p.title}</div>
-                  <div className="card-price">₹{p.price.toLocaleString()}</div>
+                 <div className="card-price">₹{p.price.toLocaleString("en-IN")}</div>
+
                 </div>
                 <div className="meta-row">
                   <span className="tag">{p.type}</span>
